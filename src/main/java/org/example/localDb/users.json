@@ -1,0 +1,133 @@
+[
+  {
+    "user_id": "1",
+    "user_name": "Siddharth",
+    "hashed_password": "e99a18c428cb38d5f260853678922e03",
+    "tickets_booked": [
+      {
+        "source": "Delhi",
+        "destination": "Bangalore",
+        "date_of_travel": "2024-07-01T18:30:00Z",
+        "train": {
+          "train_id": 101,
+          "train_no": "A123",
+          "seats": [
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0]
+          ],
+          "stations": {
+            "Delhi": "13:50:00",
+            "Jaipur": "13:50:00",
+            "Bangalore": "13:50:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "user_id": "2",
+    "user_name": "Bob",
+    "hashed_password": "ab56b4d92b40713acc5af89985d4b786",
+    "tickets_booked": [
+      {
+        "source": "StationC",
+        "destination": "StationD",
+        "date_of_travel": "2024-07-02T18:30:00Z",
+        "train": {
+          "train_id": 102,
+          "train_no": "B456",
+          "seats": [
+            [0, 1, 1],
+            [1, 0, 0]
+          ],
+          "stations": {
+            "StationC": "09:00:00",
+            "StationE": "10:30:00",
+            "StationF": "12:00:00",
+            "StationD": "13:30:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "user_id": "3",
+    "user_name": "Charlie",
+    "hashed_password": "4a8a08f09d37b73795649038408b5f33",
+    "tickets_booked": [
+      {
+        "source": "StationE",
+        "destination": "StationF",
+        "date_of_travel": "2024-07-03T18:30:00Z",
+        "train": {
+          "train_id": 103,
+          "train_no": "C789",
+          "seats": [
+            [1, 1, 0],
+            [0, 0, 1]
+          ],
+          "stations": {
+            "StationE": "08:00:00",
+            "StationG": "09:30:00",
+            "StationH": "11:00:00",
+            "StationF": "12:30:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "user_id": "4",
+    "user_name": "Diana",
+    "hashed_password": "827ccb0eea8a706c4c34a16891f84e7b",
+    "tickets_booked": [
+      {
+        "source": "StationG",
+        "destination": "StationH",
+        "date_of_travel": "2024-07-04T18:30:00Z",
+        "train": {
+          "train_id": 104,
+          "train_no": "D012",
+          "seats": [
+            [0, 1, 0],
+            [1, 1, 1]
+          ],
+          "stations": {
+            "StationG": "07:00:00",
+            "StationI": "08:30:00",
+            "StationJ": "10:00:00",
+            "StationH": "11:30:00"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "user_id": "5",
+    "user_name": "Eve",
+    "hashed_password": "e1671797c52e15f763380b45e841ec32",
+    "tickets_booked": [
+      {
+        "source": "StationI",
+        "destination": "StationJ",
+        "date_of_travel": "2024-07-05T18:30:00Z",
+        "train": {
+          "train_id": 105,
+          "train_no": "E345",
+          "seats": [
+            [1, 0, 0],
+            [0, 1, 1]
+          ],
+          "stations": {
+            "StationI": "06:00:00",
+            "StationK": "07:30:00",
+            "StationL": "09:00:00",
+            "StationJ": "10:30:00"
+          }
+        }
+      }
+    ]
+  }
+]
